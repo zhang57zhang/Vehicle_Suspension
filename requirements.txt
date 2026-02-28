@@ -1,0 +1,12 @@
+# FMU生成依赖
+fmpy==0.3.20  # FMU Python库
+numpy==1.26.3
+scipy==1.12.0
+pandas==2.2.0
+modelica-build==0.2.0  # Modelica编译支持
+
+# 可选：如果使用OpenModelica
+# openmodelica-python-api==0.5.4
+
+# 可选：如果使用OMEdit GUI生成
+# 无需Python库，通过OMEdit GUI生成FMU
